@@ -1,0 +1,14 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container img {
+  width: 300px;
+}
+
+button {
+  border: 1px solid grey;
+  margin: 10px;
+}
